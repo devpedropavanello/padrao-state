@@ -1,6 +1,11 @@
 ﻿# padrao-state
 
-Implementacao isolada do padrao state extraida do projeto original Padroes-de-Projetos.
+Implementacao em Java do padrao State.
+
+## Estrutura
+
+- `src/main/java`: implementacao do padrao
+- `src/test/java`: testes automatizados
 
 ## Como executar os testes
 
